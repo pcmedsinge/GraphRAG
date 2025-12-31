@@ -1,0 +1,45 @@
+# Graph RAG Learning Path - Dependencies
+
+# Core LLM & Embeddings
+openai>=1.0.0
+tiktoken>=0.5.0
+
+# Microsoft GraphRAG
+graphrag>=0.3.0
+
+# Vector Store (for traditional RAG comparison)
+chromadb>=0.4.0
+faiss-cpu>=1.7.0
+
+# Graph Database (Optional - Phase 3)
+neo4j>=5.0.0
+
+# Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+pyarrow>=14.0.0
+
+# Visualization
+networkx>=3.0
+matplotlib>=3.7.0
+pyvis>=0.3.0
+plotly>=5.18.0
+
+# Web Framework (Final Project)
+fastapi>=0.104.0
+uvicorn>=0.24.0
+streamlit>=1.28.0
+
+# Utilities
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+rich>=13.0.0
+tqdm>=4.66.0
+
+# Jupyter for exploration
+jupyter>=1.0.0
+ipykernel>=6.0.0
+
+# Document Processing
+pypdf>=3.0.0
+beautifulsoup4>=4.12.0
